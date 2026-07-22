@@ -1,0 +1,9 @@
+film scaled Cartesian fixture
+2.0
+1.0 0.0 0.0
+0.0 1.0 0.0
+0.0 0.0 10.0
+C
+1
+Cartesian
+0.25 0.25 2.0
