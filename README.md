@@ -60,4 +60,4 @@ Tests cover scaled Cartesian POSCAR input, multiple-candidate retention, determi
 
 Pymatgen implements the broader Zur--McGill interface-matching family and coherent interface construction. Twister targets commensurate moire cells and relaxation. ASE provides the maintained POSCAR I/O and supercell machinery used by this MVP. Atomate2 is an appropriate downstream workflow layer for calculation provenance and error handling. See [ECOSYSTEM.md](https://github.com/Xin-Jiaqi/heterojunction/blob/main/docs/ECOSYSTEM.md) and [STRUCTURE_CONTRACT.md](https://github.com/Xin-Jiaqi/heterojunction/blob/main/docs/STRUCTURE_CONTRACT.md).
 
-Public release remains **BLOCKED** pending the license and intellectual-property review described in [RELEASE_GATES.md](https://github.com/Xin-Jiaqi/heterojunction/blob/main/RELEASE_GATES.md). Public visibility alone does not grant reuse rights.
+The package is available under the [BSD 3-Clause License](LICENSE). Public release remains **BLOCKED** pending the ownership and disclosure review described in [RELEASE_GATES.md](https://github.com/Xin-Jiaqi/heterojunction/blob/main/RELEASE_GATES.md).
