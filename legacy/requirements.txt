@@ -1,0 +1,3 @@
+# Historical, unpinned dependency used by get_heterojunction.py.
+# This file is documentary and is not installed by the modern package.
+numpy
